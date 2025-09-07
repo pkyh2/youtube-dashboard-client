@@ -1,0 +1,109 @@
+/* 전역 스타일 - Material Design 3 기반 */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html {
+  font-family: 'Inter', 'Roboto', sans-serif;
+  line-height: 1.6;
+}
+
+/* 부드러운 전환 애니메이션 */
+* {
+  box-sizing: border-box;
+}
+
+/* 커스텀 스타일 */
+.trend-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 16px;
+  border: 1px solid rgb(var(--v-theme-outline));
+}
+
+.trend-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+.chart-container {
+  width: 100%;
+  height: 380px;
+  padding: 24px;
+  background: rgb(var(--v-theme-surface));
+  border-radius: 16px;
+  border: 1px solid rgb(var(--v-theme-outline));
+}
+
+/* 유틸리티 클래스 */
+.rounded-xl {
+  border-radius: 16px;
+}
+
+.rounded-lg {
+  border-radius: 12px;
+}
+
+.rounded-md {
+  border-radius: 8px;
+}
+
+.shadow-soft {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.shadow-elevated {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* YouTube 브랜딩 색상 */
+.youtube-red {
+  color: #FF0000;
+}
+
+.bg-youtube-red {
+  background-color: #FF0000;
+}
+
+/* 개선된 스크롤바 스타일링 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--v-theme-surface-variant));
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--v-theme-outline));
+  border-radius: 3px;
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--v-theme-on-surface-variant));
+}
+
+/* 포커스 스타일 개선 */
+*:focus-visible {
+  outline: 2px solid rgb(var(--v-theme-primary));
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* 텍스트 선택 스타일 */
+::selection {
+  background: rgba(var(--v-theme-primary), 0.2);
+  color: rgb(var(--v-theme-on-surface));
+}
+
+/* 카드 공통 스타일 */
+.card-refined {
+  background: rgb(var(--v-theme-surface));
+  border: 1px solid rgb(var(--v-theme-outline));
+  border-radius: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-refined:hover {
+  border-color: rgba(var(--v-theme-primary), 0.5);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
